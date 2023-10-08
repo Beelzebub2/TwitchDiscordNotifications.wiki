@@ -1,1 +1,1 @@
-Welcome to the TwitchDiscordNotifications wiki!
+# Welcome to the TwitchDiscordNotifications wiki!
