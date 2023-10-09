@@ -10,7 +10,7 @@ In the newly created file, define your command using the discord.py library. Her
 import discord
 from discord.ext import commands
 class MyCommand(commands.Cog):
-    def __init__(self, bot):
+    def __init__(self, bot) -> None:
         self.bot = bot
 
     @commands.command(
@@ -18,7 +18,7 @@ class MyCommand(commands.Cog):
         help="Says hello to the user",
         usage="hello",
     )
-    async def hello(self, ctx):
+    async def hello(self, ctx) -> None:
         await ctx.send(f"Hello, {ctx.author.mention}!")
 ```  
 
